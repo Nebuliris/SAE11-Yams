@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>Yams</AssemblyName>
+    <RootNamespace>Yams</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- Le site web n'est pas du code C# : on l'exclut de la compilation -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);SiteWeb/**</DefaultItemExcludes>
+  </PropertyGroup>
+
+</Project>

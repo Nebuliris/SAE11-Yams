@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Yam's - Fiche de Résultat et Suivi de Partie</title>
+    <meta name="description" content="Découvrez notre fiche de score Yam's, une solution simple et interactive pour suivre vos parties de Yam's, avec vue globale et tour par tour. Téléchargez le jeu et revoyez vos parties tour par tour !">
+    <link rel="icon" href="./Images/Yam's.ico"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar">
+        <div class="navbar-links">
+            <a id="acceuil-a" href="accueil.html"><em id="green_text"> -- </em><strong>Accueil</strong><em id="green_text"> -- </em></a>
+            <a href="telechargement.html"><em id="green_text"> -- </em><strong>Téléchargement</strong><em id="green_text"> -- </em></a>
+            <a href="resultat.html"><em id="green_text"> -- </em><strong>Fiche de Résultat</strong><em id="green_text"> -- </em></a>
+        </div>
+    </header>
+    
+    <main>
+        <section id="download-section">
+            <h2>Page de téléchargement de notre application Yam's</h2>
+            <p id="desc-dl">Prêt à commencer votre partie ? Cliquez sur le bouton ci-dessous, puis téléchargez le fichier qui correspond à votre système (Windows, Linux ou macOS). Aucune installation n'est nécessaire !</p>
+        </section>
+        <div id="div-btn-dl">
+            <button id="btn-dl" onclick="window.open('https://github.com/Nebuliris/SAE11-Yams/releases/latest')" style="background-color: transparent; border: none; cursor: pointer;">
+                <img id="img-dl" src="./Images/dl.png" alt="Télécharger l'application Yam's">
+            </button>
+        </div>
+        <section id="instructions-section">
+            <h2>Comment jouer au jeu ?</h2>
+            <p>Le jeu se joue dans un terminal, à deux joueurs. Choisissez le fichier adapté à votre ordinateur sur la page de téléchargement, puis suivez les instructions :</p>
+
+            <ul>
+                <li><strong>Windows :</strong> téléchargez <code>Yams-windows-x64.exe</code> et double-cliquez dessus. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <em>Informations complémentaires</em> puis <em>Exécuter quand même</em> (le fichier n'est simplement pas signé).</li>
+                <br>
+                <li><strong>Linux :</strong> téléchargez <code>Yams-linux-x64</code> (ou <code>Yams-linux-arm64</code> sur Raspberry Pi), puis dans un terminal ouvert dans le même dossier : <code>chmod +x ./Yams-linux-x64 && ./Yams-linux-x64</code></li>
+                <br>
+                <li><strong>macOS :</strong> téléchargez <code>Yams-macos-arm64</code> (Mac M1 et plus récents) ou <code>Yams-macos-x64</code> (Mac Intel), puis dans le Terminal : <code>xattr -d com.apple.quarantine ./Yams-macos-arm64; chmod +x ./Yams-macos-arm64 && ./Yams-macos-arm64</code></li>
+                <br>
+                <li><strong>Depuis le code source</strong> (avec le <a href="https://dotnet.microsoft.com/download">SDK .NET 8</a>) : <code>dotnet run</code> à la racine du projet.</li>
+            </ul>
+
+            <p>Une fois ces étapes réalisées, vous pouvez commencer à jouer immédiatement. Préparez-vous pour des parties palpitantes et suivez vos scores grâce à notre application !</p>
+        </section>
+
+        <section id="score-tracking-section">
+            <h2>Suivi de score et fiche de résultat</h2>
+            <p>Avec notre application Yam's, jouer et conserver une trace de vos scores n'a jamais été aussi simple. À la fin de la partie, le jeu enregistre un fichier <code>.json</code> : importez-le dans la page « Fiche de Résultat » pour revoir chaque tour et visualiser les scores. Notre fiche de résultat est conçue pour une clarté optimale, vous aidant à analyser vos performances et à améliorer votre stratégie. Relevez le défi et visez toujours le meilleur score !</p>
+        </section>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>
+

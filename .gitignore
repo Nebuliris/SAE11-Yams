@@ -1,0 +1,11 @@
+# Compilation .NET
+bin/
+obj/
+publish/
+*.exe
+
+# Parties générées par le jeu
+/partie-*.json
+
+# Ancienne version du site
+SiteWebV2/
