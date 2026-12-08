@@ -2,7 +2,7 @@
 
 Projet réalisé dans le cadre de la SAE 1.1.
 
-**🌐 Site en ligne : [nebuliris.github.io/SAE11-Yams](https://nebuliris.github.io/yams-but-project/)** · **📥 [Télécharger le jeu](https://github.com/Nebuliris/SAE11-Yams/releases/latest)**
+**🌐 Site en ligne : [nebuliris.github.io/yams-but-project](https://nebuliris.github.io/yams-but-project/)** · **📥 [Télécharger le jeu](https://github.com/Nebuliris/yams-but-project/releases/latest)**
 
 ## 📌 Description
 
@@ -31,7 +31,7 @@ Fonctionnalités :
 
 Dossier : `SiteWeb/` — fonctionne entièrement dans le navigateur, **sans serveur**.
 
-Disponible en ligne : **https://nebuliris.github.io/SAE11-Yams/** (ou en local, en ouvrant `SiteWeb/accueil.html`).
+Disponible en ligne : **https://nebuliris.github.io/yams-but-project/** (ou en local, en ouvrant `SiteWeb/accueil.html`).
 
 * **Import du fichier JSON** de la partie (page « Fiche de Résultat »)
 * Bouton **« Voir un exemple »** pour tester sans avoir joué
@@ -53,7 +53,7 @@ Le fichier JSON contient :
 
 ### ▶️ Lancer le jeu
 
-**Avec un exécutable** (aucune installation) : téléchargez le fichier correspondant à votre système sur la page [Releases](https://github.com/Nebuliris/SAE11-Yams/releases/latest).
+**Avec un exécutable** (aucune installation) : téléchargez le fichier correspondant à votre système sur la page [Releases](https://github.com/Nebuliris/yams-but-project/releases/latest).
 
 | Système | Fichier | Lancement |
 |---|---|---|
@@ -71,7 +71,7 @@ dotnet run
 
 1. Jouer une partie dans le terminal
 2. Ouvrir le site :
-   * **en ligne** : https://nebuliris.github.io/SAE11-Yams/
+   * **en ligne** : https://nebuliris.github.io/yams-but-project/
    * **ou en local** : ouvrir `SiteWeb/accueil.html` dans un navigateur (double-clic suffit)
 3. Aller sur « [Fiche de Résultat](https://nebuliris.github.io/yams-but-project/resultat.html) » et choisir le fichier `partie-<code>.json` généré (le fichier reste sur votre ordinateur, rien n'est envoyé)
 4. Naviguer entre la vue globale et la vue tour par tour
