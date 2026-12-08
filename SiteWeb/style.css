@@ -524,7 +524,9 @@ button:hover {
     }
 }
 
-/* séparation plus marquée entre le joueur 1 et le joueur 2 dans la vue globale */
+/* séparations plus marquées (tour | joueur 1 | joueur 2) dans la vue globale */
+#resumeGlobal th:nth-child(2),
+#resumeGlobal td:nth-child(2),
 #resumeGlobal th:nth-child(4),
 #resumeGlobal td:nth-child(4) {
     border-left: 3px solid rgba(214, 182, 112, 0.55);
