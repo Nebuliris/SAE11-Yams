@@ -531,3 +531,12 @@ button:hover {
 #resumeGlobal td:nth-child(4) {
     border-left: 3px solid rgba(214, 182, 112, 0.55);
 }
+
+/* valeurs des dés sous le nom du challenge, sur une seule ligne */
+.challenge-tour, .des-tour {
+    white-space: nowrap;
+}
+
+.des-tour {
+    opacity: 0.8;
+}

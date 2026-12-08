@@ -155,9 +155,9 @@
                 tableauHTML += `
                     <tr>
                         <td>${index + 1}</td>
-                        <td>${nomChallenge(joueur1Result.challenge)} : ${joueur1Result.dice.join(", ")}</td>
+                        <td><span class="challenge-tour">${nomChallenge(joueur1Result.challenge)}</span><br><span class="des-tour">${joueur1Result.dice.join(", ")}</span></td>
                         <td>${joueur1Result.score}</td>
-                        <td>${nomChallenge(joueur2Result.challenge)} : ${joueur2Result.dice.join(", ")}</td>
+                        <td><span class="challenge-tour">${nomChallenge(joueur2Result.challenge)}</span><br><span class="des-tour">${joueur2Result.dice.join(", ")}</span></td>
                         <td>${joueur2Result.score}</td>
                     </tr>
                 `;
