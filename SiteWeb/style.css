@@ -466,3 +466,60 @@ button:hover {
 #img-dl:hover {
     filter: saturate(0.85) brightness(1);
 }
+
+/* --- Mobile : le contenu prend toute la largeur et le tableau reste dans le cadre --- */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+#img-dl, #btn-dl {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 700px) {
+    body {
+        width: 100%;
+        padding: 0.6rem;
+    }
+
+    #navbar {
+        height: auto;
+        padding: 0.4rem 0.3rem;
+        z-index: 10;
+    }
+
+    #navbar a {
+        width: auto;
+        flex: 1;
+        padding: 0.5rem 0.2rem;
+        font-size: 0.9rem;
+        line-height: 1.15;
+    }
+
+    #vueGlobale, #vueTour {
+        padding: 0.8rem 0.4rem;
+    }
+
+    section {
+        padding: 0.8rem 0.4rem;
+    }
+
+    /* si un tableau est encore trop large, il défile dans son cadre au lieu de déborder */
+    #vueGlobale, #vueGlobale > div, main, .tableau-scroll {
+        overflow-x: auto;
+    }
+
+    table {
+        font-size: 0.82rem;
+    }
+
+    th, td {
+        padding: 0.35rem 0.25rem;
+    }
+
+    .des img {
+        width: 1.3rem;
+        height: auto;
+    }
+}
