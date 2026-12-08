@@ -2,6 +2,8 @@
 
 Projet réalisé dans le cadre de la SAE 1.1.
 
+**🌐 Site en ligne : [nebuliris.github.io/SAE11-Yams](https://nebuliris.github.io/SAE11-Yams/)** · **📥 [Télécharger le jeu](https://github.com/Nebuliris/SAE11-Yams/releases/latest)**
+
 ## 📌 Description
 
 Ce projet propose une implémentation complète du jeu **Yams (Yahtzee)** en **C#**, jouable directement dans le terminal.
@@ -28,6 +30,8 @@ Fonctionnalités :
 ### 🌐 2. Site web de visualisation
 
 Dossier : `SiteWeb/` — fonctionne entièrement dans le navigateur, **sans serveur**.
+
+Disponible en ligne : **https://nebuliris.github.io/SAE11-Yams/** (ou en local, en ouvrant `SiteWeb/accueil.html`).
 
 * **Import du fichier JSON** de la partie (page « Fiche de Résultat »)
 * Bouton **« Voir un exemple »** pour tester sans avoir joué
@@ -66,9 +70,15 @@ dotnet run
 ### 🌐 Utiliser le site web
 
 1. Jouer une partie dans le terminal
-2. Ouvrir `SiteWeb/accueil.html` dans un navigateur (double-clic suffit)
-3. Aller sur « Fiche de Résultat » et choisir le fichier `partie-<code>.json` généré
+2. Ouvrir le site :
+   * **en ligne** : https://nebuliris.github.io/SAE11-Yams/
+   * **ou en local** : ouvrir `SiteWeb/accueil.html` dans un navigateur (double-clic suffit)
+3. Aller sur « [Fiche de Résultat](https://nebuliris.github.io/SAE11-Yams/resultat.html) » et choisir le fichier `partie-<code>.json` généré (le fichier reste sur votre ordinateur, rien n'est envoyé)
 4. Naviguer entre la vue globale et la vue tour par tour
+
+Pas encore de partie ? Le bouton **« Voir un exemple »** affiche une partie de démonstration.
+
+> Le site en ligne est publié depuis la branche `gh-pages`, qui contient une copie du dossier `SiteWeb/`.
 
 ### 📦 Générer les exécutables
 
