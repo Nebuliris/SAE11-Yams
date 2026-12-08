@@ -540,3 +540,48 @@ button:hover {
 .des-tour {
     opacity: 0.8;
 }
+
+/* --- Mobile : laisser voir le tapis de jeu ---
+   Le contenu ne prend plus toute la largeur, il est un peu transparent,
+   et la texture est posée sur un calque fixe (background-attachment: fixed
+   est ignoré ou étiré sur la plupart des téléphones). */
+@media (max-width: 700px) {
+    html {
+        background-image: none;
+    }
+
+    html::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background-color: #0b2a1c;
+        background-image: linear-gradient(rgba(6, 24, 15, 0.5), rgba(6, 24, 15, 0.5)), url("./Images/texture.png");
+        background-size: cover;
+        background-position: center;
+    }
+
+    body {
+        width: calc(100% - 1.6rem);
+        margin: 0.8rem auto;
+        border-radius: 1rem;
+        background-color: rgba(20, 82, 54, 0.78);
+    }
+}
+
+/* petits écrans (≤ 400px) : marges resserrées pour que le tableau tienne */
+@media (max-width: 400px) {
+    body {
+        width: calc(100% - 1rem);
+        margin: 0.5rem auto;
+        padding: 0.4rem;
+    }
+
+    #vueGlobale, #vueTour, section {
+        padding: 0.6rem 0.15rem;
+    }
+
+    th, td {
+        padding: 0.3rem 0.15rem;
+    }
+}
