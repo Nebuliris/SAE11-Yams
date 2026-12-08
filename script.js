@@ -154,7 +154,7 @@
         
                 tableauHTML += `
                     <tr>
-                        <td>Tour ${index + 1}</td>
+                        <td>${index + 1}</td>
                         <td>${nomChallenge(joueur1Result.challenge)} : ${joueur1Result.dice.join(", ")}</td>
                         <td>${joueur1Result.score}</td>
                         <td>${nomChallenge(joueur2Result.challenge)} : ${joueur2Result.dice.join(", ")}</td>
