@@ -2,7 +2,7 @@
 
 Projet réalisé dans le cadre de la SAE 1.1.
 
-**🌐 Site en ligne : [nebuliris.github.io/SAE11-Yams](https://nebuliris.github.io/SAE11-Yams/)** · **📥 [Télécharger le jeu](https://github.com/Nebuliris/SAE11-Yams/releases/latest)**
+**🌐 Site en ligne : [nebuliris.github.io/SAE11-Yams](https://nebuliris.github.io/yams-but-project/)** · **📥 [Télécharger le jeu](https://github.com/Nebuliris/SAE11-Yams/releases/latest)**
 
 ## 📌 Description
 
@@ -17,7 +17,7 @@ Le projet se compose de deux parties principales :
 ### 🎮 1. Jeu en terminal (C#)
 
 * Code source : `yam_fini.cs` (projet : `Yams.csproj`, .NET 8)
-* Exécutables prêts à l'emploi : page [Releases](https://github.com/Nebuliris/SAE11-Yams/releases/latest) (Windows, Linux, macOS)
+* Exécutables prêts à l'emploi : page [Releases](https://github.com/Nebuliris/yams-but-project/releases/latest) (Windows, Linux, macOS)
 
 Fonctionnalités :
 
@@ -73,7 +73,7 @@ dotnet run
 2. Ouvrir le site :
    * **en ligne** : https://nebuliris.github.io/SAE11-Yams/
    * **ou en local** : ouvrir `SiteWeb/accueil.html` dans un navigateur (double-clic suffit)
-3. Aller sur « [Fiche de Résultat](https://nebuliris.github.io/SAE11-Yams/resultat.html) » et choisir le fichier `partie-<code>.json` généré (le fichier reste sur votre ordinateur, rien n'est envoyé)
+3. Aller sur « [Fiche de Résultat](https://nebuliris.github.io/yams-but-project/resultat.html) » et choisir le fichier `partie-<code>.json` généré (le fichier reste sur votre ordinateur, rien n'est envoyé)
 4. Naviguer entre la vue globale et la vue tour par tour
 
 Pas encore de partie ? Le bouton **« Voir un exemple »** affiche une partie de démonstration.
